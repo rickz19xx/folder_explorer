@@ -11,7 +11,7 @@
 
 1. **Clone & Install**
    ```bash
-   git clone <repository-url>
+   Clone this repository
    cd folder_explorer
    npm install or npm install --legacy-peer-deps
    ```
